@@ -1,0 +1,56 @@
+{
+  "network": "GenLayer Studio",
+  "captured_at": "2026-12-07T12:35:05+08:00",
+  "source_version": "task-acceptance-v1",
+  "contract": "0x1b977d8A7035A4b021D0f8b1bC2c055C71f64219",
+  "deploy_tx": "0x4f3a1a387adf42f375b74841567c335584230d74ca350478d99770fa5935ac06",
+  "task": {
+    "task_id": "task-v1",
+    "title": "Agent task runner",
+    "worker": "Acme Worker",
+    "brief_url": "https://raw.githubusercontent.com/fan-yu0/task-acceptance-adjudicator/master/examples/task-brief.md",
+    "required_mask": 15,
+    "required": [
+      "implementation",
+      "tests",
+      "docs",
+      "demo"
+    ],
+    "reward": 1000000,
+    "due_date": "2026-12-31",
+    "state": 2,
+    "state_name": "WITHDRAWN",
+    "round": 1,
+    "registration_tx": "0x07de6ca31f5f84b45f4afe179562fa2490b41e1b28345bfc59d4ebbdba81ae37"
+  },
+  "submission": {
+    "submission_id": "sub-v1",
+    "evidence_url": "https://raw.githubusercontent.com/fan-yu0/task-acceptance-adjudicator/master/examples/submission.md",
+    "submitted_on": "2026-12-07",
+    "submission_tx": "0xdf9b089c75af8d56f345393d6e6ca9a45b583e929357361251a6d2ccefce6ea7",
+    "assessment_tx": "0x6db58586fc2bb2c8c684031706945280742e7a0e36ff7cca61305d905cf9c732",
+    "state": 1,
+    "decision": 1,
+    "decision_name": "ACCEPTED",
+    "present_mask": 15,
+    "present": [
+      "implementation",
+      "tests",
+      "docs",
+      "demo"
+    ],
+    "missing_mask": 0,
+    "missing": [],
+    "award_bps": 10000,
+    "award_amount": 1000000,
+    "consistency": "consistent",
+    "is_task_accepted_before_withdrawal": true,
+    "is_task_accepted_after_withdrawal": false,
+    "round": 2
+  },
+  "withdrawal_tx": "0x85fe74e8d6ab047bba3da1889c21c3f911cc4682a7112aa23a7499c6c11279bf",
+  "checks": {
+    "trusted_submission_date": "2026-12-07",
+    "withdrawal_invalidates_release": true
+  }
+}

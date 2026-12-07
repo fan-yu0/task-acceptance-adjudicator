@@ -91,4 +91,23 @@ stability.
 
 ## Live deployment
 
-_To be filled after deployment._
+| Field | Value |
+| --- | --- |
+| Network | GenLayer Studio |
+| Contract | `0x1b977d8A7035A4b021D0f8b1bC2c055C71f64219` |
+| Deploy tx | `0x4f3a1a387adf42f375b74841567c335584230d74ca350478d99770fa5935ac06` |
+| Task | `task-v1` |
+| Task registration tx | `0x07de6ca31f5f84b45f4afe179562fa2490b41e1b28345bfc59d4ebbdba81ae37` |
+| Submission | `sub-v1` |
+| Submission tx | `0xdf9b089c75af8d56f345393d6e6ca9a45b583e929357361251a6d2ccefce6ea7` |
+| Assessment tx | `0x6db58586fc2bb2c8c684031706945280742e7a0e36ff7cca61305d905cf9c732` |
+| Withdrawal tx | `0x85fe74e8d6ab047bba3da1889c21c3f911cc4682a7112aa23a7499c6c11279bf` |
+| Live decision | `ACCEPTED` - implementation, tests, docs and deployed artifact evidenced |
+| Masks | `present_mask=15`, `missing_mask=0` |
+| Award | `award_bps=10000`, `award_amount=1000000` |
+| Release check | `is_task_accepted` was `true` before withdrawal and `false` after |
+
+The live scenario deliberately withdraws the parent task after acceptance. The
+submission decision remains `ACCEPTED` for audit, while the release signal
+flips to `false`. See `evidence/live.json` for the captured reads and
+transactions.
